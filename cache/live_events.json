@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01 14:35:16",
+ "updated_at": "2026-12-02 08:34:41",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,66 +7,66 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 39.36,
-   "change_pct": -1.16,
-   "vol_ratio": 1.0,
-   "turnover": 7.94,
+   "price": 39.27,
+   "change_pct": -1.38,
+   "vol_ratio": 0.99,
+   "turnover": 8.74,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-01 14:35"
+   "time": "12-02 08:34"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 100.86,
-   "change_pct": -2.33,
-   "vol_ratio": 0.98,
-   "turnover": 8.33,
+   "price": 100.36,
+   "change_pct": -2.82,
+   "vol_ratio": 0.99,
+   "turnover": 9.37,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-01 14:35"
+   "time": "12-02 08:34"
   },
   {
    "code": "sh688037",
    "name": "芯源微",
    "type": "急跌",
-   "price": 298.18,
-   "change_pct": -5.21,
-   "vol_ratio": 0.94,
-   "turnover": 3.09,
-   "msg": "跌幅 -5.21%，快速跳水",
+   "price": 296.86,
+   "change_pct": -5.63,
+   "vol_ratio": 0.93,
+   "turnover": 3.41,
+   "msg": "跌幅 -5.63%，快速跳水",
    "severity": "critical",
    "is_holding": false,
-   "time": "12-01 14:35"
+   "time": "12-02 08:34"
   },
   {
    "code": "sz003033",
    "name": "征和工业",
    "type": "放量异动",
-   "price": 81.78,
-   "change_pct": 6.3,
-   "vol_ratio": 2.5,
-   "turnover": 10.11,
-   "msg": "量比 2.5 倍，成交量突然放大",
+   "price": 81.27,
+   "change_pct": 5.64,
+   "vol_ratio": 2.41,
+   "turnover": 10.85,
+   "msg": "量比 2.4 倍，成交量突然放大",
    "severity": "high",
    "is_holding": true,
-   "time": "12-01 14:35"
+   "time": "12-02 08:34"
   },
   {
    "code": "sz003033",
    "name": "征和工业",
    "type": "急拉",
-   "price": 81.78,
-   "change_pct": 6.3,
-   "vol_ratio": 2.5,
-   "turnover": 10.11,
-   "msg": "涨幅 +6.30%，快速拉升",
+   "price": 81.27,
+   "change_pct": 5.64,
+   "vol_ratio": 2.41,
+   "turnover": 10.85,
+   "msg": "涨幅 +5.64%，快速拉升",
    "severity": "high",
    "is_holding": true,
-   "time": "12-01 14:35"
+   "time": "12-02 08:34"
   }
  ]
 }
