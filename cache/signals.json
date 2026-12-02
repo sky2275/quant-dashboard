@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-02 08:34:43",
- "signal_count": 4,
- "attack_count": 1,
- "defend_count": 3,
+ "updated_at": "2026-12-02 09:38:11",
+ "signal_count": 2,
+ "attack_count": 0,
+ "defend_count": 2,
  "signals": [
   {
    "type": "防守",
@@ -10,7 +10,7 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "severity": "critical",
-   "price": 39.27,
+   "price": 40.13,
    "ref_price": "跌破 40.53",
    "position": "清仓 / 减至观察仓",
    "stop": null,
@@ -24,41 +24,13 @@
    "code": "sz300223",
    "name": "君正股份",
    "severity": "critical",
-   "price": 100.36,
+   "price": 102.69,
    "ref_price": "跌破 108.94",
    "position": "清仓 / 减至观察仓",
    "stop": null,
    "reason": "跌破long仓止损线（-15%），纪律止损",
    "confidence": 95,
    "trigger": "触止损"
-  },
-  {
-   "type": "防守",
-   "action": "减仓/回避",
-   "code": "sh688037",
-   "name": "芯源微",
-   "severity": "high",
-   "price": 296.86,
-   "ref_price": "不追跌",
-   "position": "回避",
-   "stop": null,
-   "reason": "跌幅 -5.63%、主力净流出-2.56亿确认，警惕资金出逃",
-   "confidence": 90,
-   "trigger": "急跌"
-  },
-  {
-   "type": "进攻",
-   "action": "加仓/持有",
-   "code": "sz003033",
-   "name": "征和工业",
-   "severity": "high",
-   "price": 81.27,
-   "ref_price": "79.64-82.90",
-   "position": "10%（短线仓）",
-   "stop": 20.9852,
-   "reason": "量比 2.4 倍放量，趋势+量能共振",
-   "confidence": 70,
-   "trigger": "急拉"
   }
  ],
  "factor_top": [
