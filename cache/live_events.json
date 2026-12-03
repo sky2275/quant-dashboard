@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 11:37:28",
+ "updated_at": "2026-12-03 14:44:44",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,27 +7,40 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 39.08,
-   "change_pct": -0.94,
-   "vol_ratio": 0.56,
-   "turnover": 2.59,
+   "price": 38.81,
+   "change_pct": -1.62,
+   "vol_ratio": 0.48,
+   "turnover": 4.22,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-03 11:37"
+   "time": "12-03 14:44"
+  },
+  {
+   "code": "sz003033",
+   "name": "征和工业",
+   "type": "急跌",
+   "price": 77.87,
+   "change_pct": -6.66,
+   "vol_ratio": 1.02,
+   "turnover": 5.72,
+   "msg": "跌幅 -6.66%，快速跳水",
+   "severity": "critical",
+   "is_holding": true,
+   "time": "12-03 14:44"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 101.58,
-   "change_pct": -0.24,
-   "vol_ratio": 0.62,
-   "turnover": 2.99,
+   "price": 100.52,
+   "change_pct": -1.28,
+   "vol_ratio": 0.55,
+   "turnover": 5.03,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-03 11:37"
+   "time": "12-03 14:44"
   }
  ]
 }
