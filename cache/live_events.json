@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03 08:47:15",
+ "updated_at": "2026-12-03 09:45:31",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,27 +7,53 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 39.45,
-   "change_pct": 0.46,
-   "vol_ratio": 0.77,
-   "turnover": 7.0,
+   "price": 39.22,
+   "change_pct": -0.58,
+   "vol_ratio": 1.31,
+   "turnover": 0.81,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-03 08:47"
+   "time": "12-03 09:45"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 101.82,
-   "change_pct": 1.45,
-   "vol_ratio": 0.8,
-   "turnover": 7.61,
+   "price": 101.46,
+   "change_pct": -0.35,
+   "vol_ratio": 1.52,
+   "turnover": 0.98,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-03 08:47"
+   "time": "12-03 09:45"
+  },
+  {
+   "code": "sz301183",
+   "name": "东田微",
+   "type": "放量异动",
+   "price": 155.22,
+   "change_pct": 4.09,
+   "vol_ratio": 2.91,
+   "turnover": 1.88,
+   "msg": "量比 2.9 倍，成交量突然放大",
+   "severity": "high",
+   "is_holding": false,
+   "time": "12-03 09:45"
+  },
+  {
+   "code": "sz003033",
+   "name": "征和工业",
+   "type": "放量异动",
+   "price": 82.79,
+   "change_pct": -0.77,
+   "vol_ratio": 2.4,
+   "turnover": 0.96,
+   "msg": "量比 2.4 倍，成交量突然放大",
+   "severity": "warn",
+   "is_holding": true,
+   "time": "12-03 09:45"
   }
  ]
 }
