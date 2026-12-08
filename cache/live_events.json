@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 11:38:03",
+ "updated_at": "2026-12-08 14:49:09",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,66 +7,66 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 39.49,
-   "change_pct": 1.26,
-   "vol_ratio": 0.85,
-   "turnover": 3.12,
+   "price": 39.9,
+   "change_pct": 2.31,
+   "vol_ratio": 0.77,
+   "turnover": 5.44,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-08 11:38"
+   "time": "12-08 14:49"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 94.93,
-   "change_pct": 5.24,
-   "vol_ratio": 0.91,
-   "turnover": 3.71,
+   "price": 95.02,
+   "change_pct": 5.34,
+   "vol_ratio": 0.8,
+   "turnover": 6.24,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-08 11:38"
+   "time": "12-08 14:49"
   },
   {
    "code": "sz003033",
    "name": "征和工业",
    "type": "急拉",
-   "price": 74.34,
-   "change_pct": 5.31,
-   "vol_ratio": 0.85,
-   "turnover": 2.81,
-   "msg": "涨幅 +5.31%，快速拉升",
+   "price": 75.5,
+   "change_pct": 6.96,
+   "vol_ratio": 0.76,
+   "turnover": 4.82,
+   "msg": "涨幅 +6.96%，快速拉升",
    "severity": "high",
    "is_holding": true,
-   "time": "12-08 11:38"
+   "time": "12-08 14:49"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "急拉",
-   "price": 94.93,
-   "change_pct": 5.24,
-   "vol_ratio": 0.91,
-   "turnover": 3.71,
-   "msg": "涨幅 +5.24%，快速拉升",
+   "price": 95.02,
+   "change_pct": 5.34,
+   "vol_ratio": 0.8,
+   "turnover": 6.24,
+   "msg": "涨幅 +5.34%，快速拉升",
    "severity": "high",
    "is_holding": true,
-   "time": "12-08 11:38"
+   "time": "12-08 14:49"
   },
   {
    "code": "sz002747",
    "name": "埃斯顿",
    "type": "急拉",
-   "price": 28.18,
-   "change_pct": 5.46,
-   "vol_ratio": 1.02,
-   "turnover": 3.15,
-   "msg": "涨幅 +5.46%，快速拉升",
+   "price": 28.14,
+   "change_pct": 5.31,
+   "vol_ratio": 0.95,
+   "turnover": 5.58,
+   "msg": "涨幅 +5.31%，快速拉升",
    "severity": "high",
    "is_holding": true,
-   "time": "12-08 11:38"
+   "time": "12-08 14:49"
   }
  ]
 }
