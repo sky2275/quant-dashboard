@@ -1,33 +1,20 @@
 {
- "updated_at": "2026-12-09 11:38:05",
+ "updated_at": "2026-12-09 14:46:33",
  "scanned": 11,
  "quote_count": 11,
  "events": [
   {
-   "code": "sh688825",
-   "name": "长鑫科技",
-   "type": "触止损",
-   "price": 39.62,
-   "change_pct": -0.7,
-   "vol_ratio": 0.74,
-   "turnover": 2.51,
-   "msg": "跌破止损线 40.53（-8%）",
-   "severity": "critical",
-   "is_holding": true,
-   "time": "12-09 11:38"
-  },
-  {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 91.71,
-   "change_pct": -3.43,
-   "vol_ratio": 0.7,
-   "turnover": 2.68,
+   "price": 93.1,
+   "change_pct": -1.97,
+   "vol_ratio": 0.59,
+   "turnover": 4.23,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-09 11:38"
+   "time": "12-09 14:46"
   },
   {
    "code": "sz003033",
@@ -35,12 +22,25 @@
    "type": "急拉",
    "price": 83.08,
    "change_pct": 10.0,
-   "vol_ratio": 1.51,
-   "turnover": 4.1,
+   "vol_ratio": 0.93,
+   "turnover": 4.77,
    "msg": "涨幅 +10.00%，快速拉升",
    "severity": "high",
    "is_holding": true,
-   "time": "12-09 11:38"
+   "time": "12-09 14:46"
+  },
+  {
+   "code": "sh688037",
+   "name": "芯源微",
+   "type": "急拉",
+   "price": 315.06,
+   "change_pct": 6.8,
+   "vol_ratio": 1.09,
+   "turnover": 3.14,
+   "msg": "涨幅 +6.80%，快速拉升",
+   "severity": "high",
+   "is_holding": false,
+   "time": "12-09 14:46"
   }
  ]
 }
