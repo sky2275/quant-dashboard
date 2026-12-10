@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-10 11:38:01",
- "signal_count": 4,
- "attack_count": 3,
+ "updated_at": "2026-12-10 14:45:21",
+ "signal_count": 1,
+ "attack_count": 0,
  "defend_count": 1,
  "signals": [
   {
@@ -10,55 +10,13 @@
    "code": "sz300223",
    "name": "君正股份",
    "severity": "critical",
-   "price": 98.06,
+   "price": 94.73,
    "ref_price": "跌破 108.94",
    "position": "清仓 / 减至观察仓",
    "stop": null,
    "reason": "跌破long仓止损线（-15%），纪律止损",
    "confidence": 95,
    "trigger": "触止损"
-  },
-  {
-   "type": "进攻",
-   "action": "加仓/持有",
-   "code": "sz300223",
-   "name": "君正股份",
-   "severity": "high",
-   "price": 98.06,
-   "ref_price": "96.10-100.02",
-   "position": "10%（长线仓）",
-   "stop": 108.93939999999999,
-   "reason": "业绩高增长，趋势+量能共振",
-   "confidence": 70,
-   "trigger": "急拉"
-  },
-  {
-   "type": "进攻",
-   "action": "买入",
-   "code": "sz002371",
-   "name": "北方华创",
-   "severity": "high",
-   "price": 584.08,
-   "ref_price": "572.40-595.76",
-   "position": "10%（短线仓）",
-   "stop": 537.35,
-   "reason": "美股传导映射标的、主力净流入+0.67亿，趋势+量能共振",
-   "confidence": 85,
-   "trigger": "急拉"
-  },
-  {
-   "type": "进攻",
-   "action": "买入",
-   "code": "sh688037",
-   "name": "芯源微",
-   "severity": "high",
-   "price": 333.56,
-   "ref_price": "326.89-340.23",
-   "position": "10%（短线仓）",
-   "stop": 306.88,
-   "reason": "量比 2.3 倍放量、主力净流入+2.26亿，趋势+量能共振",
-   "confidence": 85,
-   "trigger": "急拉"
   }
  ],
  "factor_top": [
