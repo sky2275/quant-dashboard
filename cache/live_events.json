@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 14:45:17",
+ "updated_at": "2026-12-11 08:51:00",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,14 +7,14 @@
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 94.73,
-   "change_pct": 1.79,
-   "vol_ratio": 1.12,
-   "turnover": 7.4,
+   "price": 94.6,
+   "change_pct": 1.65,
+   "vol_ratio": 1.11,
+   "turnover": 7.77,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-10 14:45"
+   "time": "12-11 08:51"
   }
  ]
 }
