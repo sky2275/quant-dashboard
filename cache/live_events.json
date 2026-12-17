@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 14:48:26",
+ "updated_at": "2026-12-17 08:35:26",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,27 +7,27 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 40.1,
-   "change_pct": 0.07,
-   "vol_ratio": 0.43,
-   "turnover": 2.67,
+   "price": 40.23,
+   "change_pct": 0.4,
+   "vol_ratio": 0.44,
+   "turnover": 2.88,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-16 14:48"
+   "time": "12-17 08:35"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 91.17,
-   "change_pct": 1.03,
-   "vol_ratio": 0.8,
-   "turnover": 4.48,
+   "price": 91.33,
+   "change_pct": 1.21,
+   "vol_ratio": 0.81,
+   "turnover": 4.76,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-16 14:48"
+   "time": "12-17 08:35"
   }
  ]
 }
