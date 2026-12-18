@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18 11:37:17",
+ "updated_at": "2026-12-18 14:50:15",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,27 +7,40 @@
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 91.02,
-   "change_pct": -0.68,
-   "vol_ratio": 0.99,
-   "turnover": 2.59,
+   "price": 89.15,
+   "change_pct": -2.72,
+   "vol_ratio": 0.82,
+   "turnover": 4.14,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-18 11:37"
+   "time": "12-18 14:50"
   },
   {
-   "code": "sz000063",
-   "name": "中兴通讯",
-   "type": "放量异动",
-   "price": 27.9,
-   "change_pct": 1.42,
-   "vol_ratio": 2.74,
-   "turnover": 1.52,
-   "msg": "量比 2.7 倍，成交量突然放大",
-   "severity": "high",
+   "code": "sz002747",
+   "name": "埃斯顿",
+   "type": "触止损",
+   "price": 27.35,
+   "change_pct": -4.7,
+   "vol_ratio": 0.93,
+   "turnover": 6.23,
+   "msg": "跌破止损线 27.44（-8%）",
+   "severity": "critical",
+   "is_holding": true,
+   "time": "12-18 14:50"
+  },
+  {
+   "code": "sz301183",
+   "name": "东田微",
+   "type": "急跌",
+   "price": 130.15,
+   "change_pct": -5.33,
+   "vol_ratio": 1.04,
+   "turnover": 7.06,
+   "msg": "跌幅 -5.33%，快速跳水",
+   "severity": "critical",
    "is_holding": false,
-   "time": "12-18 11:37"
+   "time": "12-18 14:50"
   }
  ]
 }
