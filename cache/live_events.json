@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 22:07:01",
+ "updated_at": "2026-12-21 22:16:23",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -14,7 +14,7 @@
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-21 22:07"
+   "time": "12-21 22:16"
   },
   {
    "code": "sz300223",
@@ -27,7 +27,7 @@
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-21 22:07"
+   "time": "12-21 22:16"
   },
   {
    "code": "sz000063",
@@ -40,7 +40,7 @@
    "msg": "站上20日高点 28.49，趋势转强",
    "severity": "high",
    "is_holding": false,
-   "time": "12-21 22:07"
+   "time": "12-21 22:16"
   },
   {
    "code": "sz300433",
@@ -53,7 +53,7 @@
    "msg": "量比 2.9 倍，成交量突然放大",
    "severity": "high",
    "is_holding": false,
-   "time": "12-21 22:07"
+   "time": "12-21 22:16"
   },
   {
    "code": "sz300433",
@@ -66,7 +66,7 @@
    "msg": "涨幅 +11.37%，快速拉升",
    "severity": "high",
    "is_holding": false,
-   "time": "12-21 22:07"
+   "time": "12-21 22:16"
   }
  ]
 }
