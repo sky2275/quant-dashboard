@@ -1,46 +1,72 @@
 {
- "updated_at": "2026-12-18 14:50:15",
+ "updated_at": "2026-12-21 21:53:05",
  "scanned": 11,
  "quote_count": 11,
  "events": [
   {
+   "code": "sh688825",
+   "name": "长鑫科技",
+   "type": "触止损",
+   "price": 40.5,
+   "change_pct": -2.13,
+   "vol_ratio": 1.16,
+   "turnover": 4.32,
+   "msg": "跌破止损线 40.53（-8%）",
+   "severity": "critical",
+   "is_holding": true,
+   "time": "12-21 21:53"
+  },
+  {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 89.15,
-   "change_pct": -2.72,
-   "vol_ratio": 0.82,
-   "turnover": 4.14,
+   "price": 90.05,
+   "change_pct": 0.56,
+   "vol_ratio": 0.8,
+   "turnover": 3.71,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-18 14:50"
+   "time": "12-21 21:53"
   },
   {
-   "code": "sz002747",
-   "name": "埃斯顿",
-   "type": "触止损",
-   "price": 27.35,
-   "change_pct": -4.7,
-   "vol_ratio": 0.93,
-   "turnover": 6.23,
-   "msg": "跌破止损线 27.44（-8%）",
-   "severity": "critical",
-   "is_holding": true,
-   "time": "12-18 14:50"
-  },
-  {
-   "code": "sz301183",
-   "name": "东田微",
-   "type": "急跌",
-   "price": 130.15,
-   "change_pct": -5.33,
-   "vol_ratio": 1.04,
-   "turnover": 7.06,
-   "msg": "跌幅 -5.33%，快速跳水",
-   "severity": "critical",
+   "code": "sz000063",
+   "name": "中兴通讯",
+   "type": "突破",
+   "price": 28.35,
+   "change_pct": 2.46,
+   "vol_ratio": 1.56,
+   "turnover": 1.88,
+   "msg": "站上20日高点 28.49，趋势转强",
+   "severity": "high",
    "is_holding": false,
-   "time": "12-18 14:50"
+   "time": "12-21 21:53"
+  },
+  {
+   "code": "sz300433",
+   "name": "蓝思科技",
+   "type": "放量异动",
+   "price": 25.96,
+   "change_pct": 11.37,
+   "vol_ratio": 2.86,
+   "turnover": 2.89,
+   "msg": "量比 2.9 倍，成交量突然放大",
+   "severity": "high",
+   "is_holding": false,
+   "time": "12-21 21:53"
+  },
+  {
+   "code": "sz300433",
+   "name": "蓝思科技",
+   "type": "急拉",
+   "price": 25.96,
+   "change_pct": 11.37,
+   "vol_ratio": 2.86,
+   "turnover": 2.89,
+   "msg": "涨幅 +11.37%，快速拉升",
+   "severity": "high",
+   "is_holding": false,
+   "time": "12-21 21:53"
   }
  ]
 }
