@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22 11:37:35",
- "signal_count": 2,
+ "updated_at": "2026-12-22 14:35:49",
+ "signal_count": 5,
  "attack_count": 0,
- "defend_count": 2,
+ "defend_count": 5,
  "signals": [
   {
    "type": "防守",
@@ -10,7 +10,7 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "severity": "critical",
-   "price": 39.26,
+   "price": 38.4,
    "ref_price": "跌破 40.53",
    "position": "清仓 / 减至观察仓",
    "stop": null,
@@ -24,13 +24,55 @@
    "code": "sz300223",
    "name": "君正股份",
    "severity": "critical",
-   "price": 86.82,
+   "price": 85.64,
    "ref_price": "跌破 108.94",
    "position": "清仓 / 减至观察仓",
    "stop": null,
    "reason": "跌破long仓止损线（-15%），纪律止损",
    "confidence": 95,
    "trigger": "触止损"
+  },
+  {
+   "type": "防守",
+   "action": "减仓/回避",
+   "code": "sh688825",
+   "name": "长鑫科技",
+   "severity": "high",
+   "price": 38.4,
+   "ref_price": "不追跌",
+   "position": "减仓",
+   "stop": 40.53244,
+   "reason": "跌幅 -5.19%、主力净流出-13.25亿确认，警惕资金出逃",
+   "confidence": 90,
+   "trigger": "急跌"
+  },
+  {
+   "type": "防守",
+   "action": "减仓/回避",
+   "code": "sz301183",
+   "name": "东田微",
+   "severity": "high",
+   "price": 119.8,
+   "ref_price": "不追跌",
+   "position": "回避",
+   "stop": null,
+   "reason": "跌幅 -7.82%、主力净流出-0.23亿确认，警惕资金出逃",
+   "confidence": 90,
+   "trigger": "急跌"
+  },
+  {
+   "type": "防守",
+   "action": "减仓/回避",
+   "code": "sh688037",
+   "name": "芯源微",
+   "severity": "high",
+   "price": 287.53,
+   "ref_price": "不追跌",
+   "position": "回避",
+   "stop": null,
+   "reason": "跌幅 -5.99%、主力净流入+0.80亿（或为洗盘），警惕资金出逃",
+   "confidence": 65,
+   "trigger": "急跌"
   }
  ],
  "factor_top": [
