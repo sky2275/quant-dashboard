@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22 14:35:44",
+ "updated_at": "2026-12-23 08:36:26",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,66 +7,79 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "急跌",
-   "price": 38.4,
-   "change_pct": -5.19,
-   "vol_ratio": 1.31,
-   "turnover": 4.42,
-   "msg": "跌幅 -5.19%，快速跳水",
+   "price": 38.19,
+   "change_pct": -5.7,
+   "vol_ratio": 1.42,
+   "turnover": 5.31,
+   "msg": "跌幅 -5.70%，快速跳水",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-22 14:35"
+   "time": "12-23 08:36"
   },
   {
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 38.4,
-   "change_pct": -5.19,
-   "vol_ratio": 1.31,
-   "turnover": 4.42,
+   "price": 38.19,
+   "change_pct": -5.7,
+   "vol_ratio": 1.42,
+   "turnover": 5.31,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-22 14:35"
+   "time": "12-23 08:36"
+  },
+  {
+   "code": "sz300223",
+   "name": "君正股份",
+   "type": "急跌",
+   "price": 85.02,
+   "change_pct": -5.59,
+   "vol_ratio": 1.12,
+   "turnover": 4.91,
+   "msg": "跌幅 -5.59%，快速跳水",
+   "severity": "critical",
+   "is_holding": true,
+   "time": "12-23 08:36"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 85.64,
-   "change_pct": -4.9,
-   "vol_ratio": 1.03,
-   "turnover": 4.07,
+   "price": 85.02,
+   "change_pct": -5.59,
+   "vol_ratio": 1.12,
+   "turnover": 4.91,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-22 14:35"
+   "time": "12-23 08:36"
   },
   {
    "code": "sz301183",
    "name": "东田微",
    "type": "急跌",
-   "price": 119.8,
-   "change_pct": -7.82,
-   "vol_ratio": 1.04,
-   "turnover": 6.17,
-   "msg": "跌幅 -7.82%，快速跳水",
+   "price": 119.04,
+   "change_pct": -8.4,
+   "vol_ratio": 1.05,
+   "turnover": 6.94,
+   "msg": "跌幅 -8.40%，快速跳水",
    "severity": "critical",
    "is_holding": false,
-   "time": "12-22 14:35"
+   "time": "12-23 08:36"
   },
   {
    "code": "sh688037",
    "name": "芯源微",
    "type": "急跌",
-   "price": 287.53,
-   "change_pct": -5.99,
-   "vol_ratio": 1.06,
-   "turnover": 2.42,
-   "msg": "跌幅 -5.99%，快速跳水",
+   "price": 283.01,
+   "change_pct": -7.47,
+   "vol_ratio": 1.15,
+   "turnover": 2.92,
+   "msg": "跌幅 -7.47%，快速跳水",
    "severity": "critical",
    "is_holding": false,
-   "time": "12-22 14:35"
+   "time": "12-23 08:36"
   }
  ]
 }
