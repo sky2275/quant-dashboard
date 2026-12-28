@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24 23:24:34",
+ "updated_at": "2026-12-28 08:51:47",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,66 +7,53 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 37.41,
-   "change_pct": 0.51,
-   "vol_ratio": 0.61,
-   "turnover": 2.66,
+   "price": 36.98,
+   "change_pct": -1.15,
+   "vol_ratio": 0.7,
+   "turnover": 3.03,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-24 23:24"
+   "time": "12-28 08:51"
+  },
+  {
+   "code": "sz003033",
+   "name": "征和工业",
+   "type": "急跌",
+   "price": 83.09,
+   "change_pct": -7.75,
+   "vol_ratio": 0.98,
+   "turnover": 4.8,
+   "msg": "跌幅 -7.75%，快速跳水",
+   "severity": "critical",
+   "is_holding": true,
+   "time": "12-28 08:51"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 81.24,
-   "change_pct": 0.28,
-   "vol_ratio": 0.77,
-   "turnover": 3.36,
+   "price": 77.8,
+   "change_pct": -4.23,
+   "vol_ratio": 0.95,
+   "turnover": 3.94,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-24 23:24"
+   "time": "12-28 08:51"
   },
   {
-   "code": "sz003033",
-   "name": "征和工业",
-   "type": "急拉",
-   "price": 90.07,
-   "change_pct": 10.0,
-   "vol_ratio": 0.76,
-   "turnover": 4.05,
-   "msg": "涨幅 +10.00%，快速拉升",
-   "severity": "high",
-   "is_holding": true,
-   "time": "12-24 23:24"
-  },
-  {
-   "code": "sz002747",
-   "name": "埃斯顿",
-   "type": "急拉",
-   "price": 29.19,
-   "change_pct": 7.0,
-   "vol_ratio": 1.38,
-   "turnover": 9.32,
-   "msg": "涨幅 +7.00%，快速拉升",
-   "severity": "high",
-   "is_holding": true,
-   "time": "12-24 23:24"
-  },
-  {
-   "code": "sz300433",
-   "name": "蓝思科技",
-   "type": "急拉",
-   "price": 25.47,
-   "change_pct": 6.97,
-   "vol_ratio": 1.51,
-   "turnover": 2.52,
-   "msg": "涨幅 +6.97%，快速拉升",
-   "severity": "high",
+   "code": "sh688037",
+   "name": "芯源微",
+   "type": "急跌",
+   "price": 264.43,
+   "change_pct": -6.89,
+   "vol_ratio": 1.14,
+   "turnover": 2.73,
+   "msg": "跌幅 -6.89%，快速跳水",
+   "severity": "critical",
    "is_holding": false,
-   "time": "12-24 23:24"
+   "time": "12-28 08:51"
   }
  ]
 }
