@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 11:40:09",
+ "updated_at": "2026-12-29 14:46:29",
  "scanned": 11,
  "quote_count": 11,
  "events": [
@@ -7,40 +7,53 @@
    "code": "sh688825",
    "name": "长鑫科技",
    "type": "触止损",
-   "price": 36.97,
-   "change_pct": 1.45,
-   "vol_ratio": 0.87,
-   "turnover": 1.53,
+   "price": 36.64,
+   "change_pct": 0.55,
+   "vol_ratio": 0.66,
+   "turnover": 2.19,
    "msg": "跌破止损线 40.53（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-29 11:40"
+   "time": "12-29 14:46"
   },
   {
    "code": "sz300223",
    "name": "君正股份",
    "type": "触止损",
-   "price": 79.4,
-   "change_pct": 2.06,
-   "vol_ratio": 1.08,
-   "turnover": 2.2,
+   "price": 78.24,
+   "change_pct": 0.57,
+   "vol_ratio": 0.83,
+   "turnover": 3.18,
    "msg": "跌破止损线 108.94（-15%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-29 11:40"
+   "time": "12-29 14:46"
   },
   {
    "code": "sz002747",
    "name": "埃斯顿",
    "type": "触止损",
-   "price": 27.16,
-   "change_pct": 0.97,
-   "vol_ratio": 0.84,
-   "turnover": 2.82,
+   "price": 26.87,
+   "change_pct": -0.11,
+   "vol_ratio": 0.63,
+   "turnover": 3.98,
    "msg": "跌破止损线 27.44（-8%）",
    "severity": "critical",
    "is_holding": true,
-   "time": "12-29 11:40"
+   "time": "12-29 14:46"
+  },
+  {
+   "code": "sz003033",
+   "name": "征和工业",
+   "type": "急拉",
+   "price": 87.42,
+   "change_pct": 9.96,
+   "vol_ratio": 1.19,
+   "turnover": 4.97,
+   "msg": "涨幅 +9.96%，快速拉升",
+   "severity": "high",
+   "is_holding": true,
+   "time": "12-29 14:46"
   }
  ]
 }
